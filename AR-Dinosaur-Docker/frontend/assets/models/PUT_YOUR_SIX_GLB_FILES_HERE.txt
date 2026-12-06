@@ -1,0 +1,3 @@
+Copy your six existing .glb dinosaur model files into this folder:
+trex.glb, triceratops.glb, stegosaurus.glb, parasaurolophus.glb,
+velociraptor.glb, ankylosaurus.glb
